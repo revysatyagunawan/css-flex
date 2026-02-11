@@ -1,0 +1,31 @@
+* {
+
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header, .footer {
+    background-color: #1f2937;
+}
+
+.header {
+    flex: 1;
+}
+
+.call {
+    background-color: #2882f6;
+    flex: 1;
+}
+
+.quote {
+    background-color: #e5e7eb;
+    flex: 1;
+}
+
+.information {
+    flex: 1;
+}
