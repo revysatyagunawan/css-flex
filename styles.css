@@ -1,5 +1,6 @@
 * {
-
+    padding: 0;
+    margin: 0;
 }
 
 body {
@@ -16,9 +17,28 @@ body {
     flex: 1;
 }
 
-.call {
+.footer {
+    color: white;
+}
+
+h1 {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.header p, .header a {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.call, button {
     background-color: #2882f6;
+}
+
+.call {
     flex: 1;
+    color: white;
 }
 
 .quote {
@@ -28,4 +48,31 @@ body {
 
 .information {
     flex: 1;
+}
+
+.text, h2 {
+    font-size: 36px;
+    color: #1f2937;
+}
+
+.text {
+    font-weight: 300;
+}
+
+h2 {
+    font-weight: 900;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+a, button {
+    color: white;
+}
+
+a {
+    text-decoration: none;
 }
