@@ -16,21 +16,67 @@ body {
 
 .header {
     flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.header .wrap {
+    padding-top: 16px;
+    width: 1400px;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+}
+
+.header .top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header .bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header .left {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.header button {
+    align-self: flex-start;
+}
+
+.header .bottom p {
+    width: 450px;
+}
+
+.header ul {
+    display: flex;
+    gap: 24px;
 }
 
 .footer {
     color: white;
+    padding: 16px 0;
 }
 
 h1 {
     font-size: 48px;
     color: #f9faf8;
     font-weight: 900;
+    width: 400px;
 }
 
 .header p, .header a {
     font-size: 18px;
     color: #e5e7eb;
+}
+
+.header .logo {
+    font-size: 24px;
+    color: #f9faf8;
 }
 
 button {
