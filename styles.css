@@ -45,6 +45,15 @@ h1 {
 .quote {
     background-color: #e5e7eb;
     flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote-wrap {
+    width: 860px;
+    display: flex;
+    flex-direction: column;
 }
 
 .information {
@@ -82,10 +91,12 @@ h1 {
 
 .text {
     font-weight: 300;
+    align-self: center;
 }
 
 .quoter {
     font-weight: bold;
+    align-self: flex-end;
 }
 
 h2 {
