@@ -21,8 +21,9 @@ body {
 }
 
 .header .wrap {
+    box-sizing: border-box;
     padding-top: 16px;
-    width: 1400px;
+    max-width: 1400px;
     display: flex;
     flex-direction: column;
     gap: 64px;
@@ -46,10 +47,11 @@ body {
 
 .header button {
     align-self: flex-start;
+    border: none;
 }
 
 .header .bottom p {
-    width: 450px;
+    max-width: 450px;
 }
 
 .header ul {
@@ -66,7 +68,7 @@ h1 {
     font-size: 48px;
     color: #f9faf8;
     font-weight: 900;
-    width: 400px;
+    max-width: 400px;
 }
 
 .header p, .header a {
@@ -80,7 +82,7 @@ h1 {
 }
 
 button {
-    background-color: #2882f6;
+    background-color: #3882f6;
     padding: 8px 32px;
     border: white 2px solid;
     border-radius: 8px;
@@ -95,7 +97,7 @@ button {
 }
 
 .call .wrap {
-    background-color: #2882f6;
+    background-color: #3882f6;
     padding: 32px 128px;
     border-radius: 8px;
     display: flex;
@@ -111,7 +113,7 @@ button {
 }
 
 .quote .wrap {
-    width: 860px;
+    max-width: 860px;
     display: flex;
     flex-direction: column;
 }
@@ -140,7 +142,7 @@ button {
 .information li {
     display: flex;
     flex-direction: column;
-    width: 150px;
+    max-width: 150px;
     align-items: center;
 }
 
