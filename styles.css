@@ -33,13 +33,27 @@ h1 {
     color: #e5e7eb;
 }
 
-.call, button {
+button {
     background-color: #2882f6;
+    padding: 8px 32px;
+    border: white 2px solid;
+    border-radius: 8px;
 }
 
 .call {
     flex: 1;
     color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.call .wrap {
+    background-color: #2882f6;
+    padding: 32px 128px;
+    border-radius: 8px;
+    display: flex;
+    gap: 128px;
 }
 
 .quote {
@@ -50,7 +64,7 @@ h1 {
     align-items: center;
 }
 
-.quote-wrap {
+.quote .wrap {
     width: 860px;
     display: flex;
     flex-direction: column;
